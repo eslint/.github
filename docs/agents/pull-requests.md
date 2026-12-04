@@ -44,7 +44,7 @@ All features and bug fixes require tests. Ensure tests cover all of the new code
 
 ESLint's [AI Usage Policy](https://github.com/eslint/eslint/blob/main/docs/src/contribute/ai-policy.md) requires that AI-assisted contributions be disclosed. Whenever you create content on GitHub for this project, you must include a disclosure, using the name of the model (not the product) producing the content (for example, Claude Opus 5). For pull request descriptions, add a bold sentence to the top of the body, such as:
 
-> This pull request was created with AI (Claude Opus 5).
+> **This pull request was created with AI (Claude Opus 5).**
 
 If you leave a comment on a pull request, you must similarly identify yourself with a bold sentence at the bottom of a comment, such as:
 
