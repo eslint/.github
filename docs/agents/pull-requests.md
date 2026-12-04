@@ -48,6 +48,6 @@ ESLint's [AI Usage Policy](https://github.com/eslint/eslint/blob/main/docs/src/c
 
 If you leave a comment on a pull request, you must similarly identify yourself with a bold sentence at the bottom of a comment, such as:
 
-> This comment was created with AI (Claude Opus 5)
+> **This comment was created with AI (Claude Opus 5).**
 
 Failure to adhere to these requirements will lead to the pull request being closed without review.
