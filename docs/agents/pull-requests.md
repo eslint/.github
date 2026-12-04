@@ -36,6 +36,12 @@ Description guidelines:
 - Keep it short. Most descriptions need under 200 words. If you need more, use the extra words to explain "why", not to add more "what".
 - Before finishing, reread the description as someone new to this change would. Rewrite any sentence that would only make sense if you'd seen the code or this conversation.
 
+## Pull request scope
+
+A pull request must be one atomic unit of work. Only one feature, bug fix, etc. per pull request. Features tend to include documentation changes, which is acceptable because it is necessary to complete the unit of work. Bug fixes may also require documentation changes, which is acceptable.
+
+Avoid including unrelated changes in pull requests. Keep each pull request focused on accomplishing one goal.
+
 ## Include tests
 
 All features and bug fixes require tests. Ensure tests cover all of the new code paths introduced by your changes. Add unit tests when changes are isolated; also add integration tests when a change's effects are primarily scene through interaction with other code.
