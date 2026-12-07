@@ -44,7 +44,7 @@ Avoid including unrelated changes in pull requests. Keep each pull request focus
 
 ## Include tests
 
-All features and bug fixes require tests. Ensure tests cover all of the new code paths introduced by your changes. Add unit tests when changes are isolated; also add integration tests when a change's effects are primarily scene through interaction with other code.
+All features and bug fixes require tests. Ensure tests cover all of the new code paths introduced by your changes. Add unit tests when changes are isolated; also add integration tests when a change's effects are primarily seen through interaction with other code.
 
 ## Identify yourself
 
